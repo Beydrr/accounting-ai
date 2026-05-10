@@ -1,0 +1,9 @@
+*.env
+.env
+*.json
+temp_audio/
+temp_images/
+__pycache__/
+venv/
+active_memory.json
+sheets_fallback.jsonl
